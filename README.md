@@ -18,9 +18,11 @@ Trading has not started. No price or return is guaranteed. Source verification i
 
 ## Project channels / Proje kanalları
 
-- [English website](https://bessaworld.pages.dev/en/eridum/)
-- [Türkçe web sitesi](https://bessaworld.pages.dev/eridum/)
+- [English website](https://bessaworld.com/en/eridum/)
+- [Türkçe web sitesi](https://bessaworld.com/eridum/)
 - [Telegram](https://t.me/eridumofficial) — channel reported created; independent access check pending / kanal oluşturulduğu bildirildi; bağımsız erişim kontrolü bekliyor
+- [X](https://x.com/ERIDUMOfficial)
+- [Email](mailto:eridumofficial@proton.me)
 - [BaseScan](https://basescan.org/token/0x34a1Ab4759A7BA81311558b502D4812FE3cFa735)
 
 ## Documents / Belgeler (v0.3 — publication candidates / yayın adayları)
